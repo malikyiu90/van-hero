@@ -22,6 +22,10 @@ export const metadata = {
   title: "Van Hero — UK Removals & Logistics",
   description:
     "Van Hero is Moving Britain Right Now. House removals, man & van, storage and couriers across the UK. Fixed or hourly pricing, fully insured & licensed.",
+  // Google Search Console ownership proof for vanhero.online.
+  verification: {
+    google: "L6ylNbtIciFMZzjJKUFROeZ_NuM0oVZ6IXSudGz0ZwM",
+  },
 };
 
 export default function RootLayout({ children }) {
