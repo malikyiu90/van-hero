@@ -5,6 +5,7 @@ import ManVanForm from "@/components/ManVanForm";
 import { HowItWorks } from "@/components/Sections";
 
 export const metadata = {
+  alternates: { canonical: "/moving-costs" },
   title: "Moving Costs & Pricing — Van Hero",
   description: "Transparent Van Hero pricing for house removals, man & van, furniture, student moves, office moves and storage. Fixed quotes, no hidden fees.",
 };

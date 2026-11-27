@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/student-moves-coventry" },
   title: "Student Moves Across UK — Van Hero",
   description: "End-of-term moves, hall changeovers and student flat relocations from £25. 20% student discount, bike transport, flexible timing — fully insured.",
 };
 
 const data = {
+  path: "/student-moves-coventry",
   label: "Student Moves",
   pill: "Student Moves · 20% Student Discount",
   title: "Student Moves Across UK",

@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/residential-storage" },
   title: "Residential Storage — Van Hero",
   description: "Secure, clean and dry residential storage with free collection and 24/7 access. Perfect for moving home, decluttering or renovating. From £14/week, fully insured.",
 };
 
 const data = {
+  path: "/residential-storage",
   label: "Residential Storage",
   pill: "Free Collection • 24/7 Access",
   title: "Residential Storage, On Your Terms",

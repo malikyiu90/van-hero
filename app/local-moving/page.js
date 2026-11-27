@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/local-moving" },
   title: "House Removals Across the UK — Van Hero",
   description: "Reliable house removals and same-day local moves from £25 with no hidden fees. Fully insured crews, transparent pricing, 150+ five-star reviews.",
 };
 
 const data = {
+  path: "/local-moving",
   label: "Local Moving",
   pill: "40+ Active HEROS",
   title: "House Removals Across the UK",

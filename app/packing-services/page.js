@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/packing-services" },
   title: "Professional Packing Services — Van Hero",
   description: "Let our experienced team pack your home with quality materials — double-walled boxes, bubble wrap and specialist wrapping. Fully insured, from £150.",
 };
 
 const data = {
+  path: "/packing-services",
   label: "Packing Services",
   pill: "Professional Packing Service",
   title: "Professional Packing Services",

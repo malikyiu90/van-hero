@@ -5,6 +5,7 @@ import ManVanForm from "@/components/ManVanForm";
 import { HowItWorks } from "@/components/Sections";
 
 export const metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact Van Hero — UK Removals",
   description: "Get in touch with Van Hero for a free, no-obligation quote. Call, WhatsApp or email our team. Mon–Sat 8:00–18:00, Sun 10:00–14:00.",
 };

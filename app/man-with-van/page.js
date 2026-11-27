@@ -8,6 +8,7 @@ import { HowItWorks } from "@/components/Sections";
 import { posts, areas } from "@/lib/data";
 
 export const metadata = {
+  alternates: { canonical: "/man-with-van" },
   title: "Man with a Van — UK Wide — Van Hero",
   description: "Reliable man and van services across the whole of the UK. Single items to half-house moves from £25. Same-day available, fully insured.",
 };

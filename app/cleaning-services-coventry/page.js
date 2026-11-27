@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/cleaning-services-coventry" },
   title: "Waste Management & Recycling — Van Hero",
   description: "Eco-friendly, fully licensed waste collection and disposal across the West Midlands. EA-licensed carrier, 90% recycle rate, same-day response, fixed pricing.",
 };
 
 const data = {
+  path: "/cleaning-services-coventry",
   label: "Waste Management",
   pill: "Licensed Waste Carrier",
   title: "Waste Management & Recycling in UK",

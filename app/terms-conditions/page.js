@@ -2,6 +2,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
 export const metadata = {
+  alternates: { canonical: "/terms-conditions" },
   title: "Terms & Conditions — Van Hero",
   description: "The terms and conditions for Van Hero Logistics Limited removals, storage and related services.",
 };

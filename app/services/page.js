@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { serviceList } from "@/lib/serviceList";
 
 export const metadata = {
+  alternates: { canonical: "/services" },
   title: "Our Services — Van Hero",
   description: "From single items to full-scale commercial relocations, Van Hero handles house removals, man & van, storage, packing, courier, clearance and more across the UK.",
 };

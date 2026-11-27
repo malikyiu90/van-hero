@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Testimonials from "@/components/Testimonials";
 
 export const metadata = {
+  alternates: { canonical: "/about" },
   title: "About Van Hero — UK's Trusted Local Movers",
   description: "the UK's trusted movers since 2020. Built by locals, with decades of combined logistics experience, transparent pricing and 150+ five-star reviews.",
 };

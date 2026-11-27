@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/furniture-removals-coventry" },
   title: "Furniture Removal & Delivery — Van Hero",
   description: "Safe, reliable furniture collection and delivery across the UK from £25. Single items, marketplace pickups, heavy and specialist furniture — fully insured.",
 };
 
 const data = {
+  path: "/furniture-removals-coventry",
   label: "Furniture Removals",
   pill: "Furniture Moves",
   title: "Furniture Removal & Delivery",

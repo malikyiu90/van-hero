@@ -1,10 +1,13 @@
 import Nav from "@/components/Nav";
 import Newsletter from "@/components/Newsletter";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata = {
+  alternates: { canonical: "/faq" },
   title: "FAQ — Van Hero",
-  description: "Answers to common questions about Van Hero removals, pricing, booking, insurance and the areas we cover across the UK, Warwickshire and the UK.",
+  description: "Answers to common questions about Van Hero removals — pricing, booking, insurance, crew sizes and the areas we cover right across the UK.",
 };
 
 const groups = [
@@ -45,6 +48,10 @@ const groups = [
 export default function FaqPage() {
   return (
     <main>
+      {/* Flattened from the same `groups` the page renders, so the markup and
+          the visible answers are always the same text. */}
+      <JsonLd data={faqSchema(groups.flatMap((g) => g.faqs))} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "FAQ" }])} />
       <Nav />
       <div className="bg-white border-b border-line">
         <div className="mx-auto max-w-wrap px-5 py-3 text-[.82rem] text-muted">

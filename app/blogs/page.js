@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { blogPosts } from "@/lib/blog";
 
 export const metadata = {
+  alternates: { canonical: "/blogs" },
   title: "Moving Wisdom — The Van Hero Blog",
   description: "Practical, no-nonsense moving advice from the crew who does it every day — packing, pricing, student moves, storage, office moves, clearance and more.",
 };

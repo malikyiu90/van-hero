@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/european-moves-coventry" },
   title: "Removals from UK to Europe — Van Hero",
   description: "Door-to-door removals from the UK to France, Germany, Spain, Italy and beyond. Customs paperwork handled, fixed pricing, fully insured international moves.",
 };
 
 const data = {
+  path: "/european-moves-coventry",
   label: "European Moves",
   pill: "UK to Europe Removals",
   title: "Removals from UK to Europe",

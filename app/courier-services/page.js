@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/courier-services" },
   title: "Reliable Courier Services Across the UK — Van Hero",
   description: "Urgent same-day delivery across the UK and scheduled multi-drop runs across Europe. Collection within 60 minutes, fully tracked and insured.",
 };
 
 const data = {
+  path: "/courier-services",
   label: "Courier Services",
   pill: "UK · Europe",
   title: "Reliable Courier Services Across UK",

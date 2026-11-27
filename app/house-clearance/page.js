@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/house-clearance" },
   title: "House Clearance in UK — Van Hero",
   description: "Fast, professional house clearance across the UK. Fully insured licensed waste carriers who recycle 85%+ of everything collected. Waste transfer note on every job.",
 };
 
 const data = {
+  path: "/house-clearance",
   label: "House Clearance",
   pill: "House Clearance in UK",
   title: "House Clearance",

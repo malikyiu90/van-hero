@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BecomeHeroForm from "@/components/BecomeHeroForm";
 
 export const metadata = {
+  alternates: { canonical: "/become-hero" },
   title: "Van Driver & Removals Jobs Across the UK — Become a Van Hero",
   description:
     "Earn £800–£1,500 per week as a professional Van Hero. Be your own boss, choose your hours, and work with a team that values your graft. Now hiring drivers in the UK.",

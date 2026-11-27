@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/office-removals" },
   title: "Office Removals UK — Van Hero",
   description: "Professional office and commercial relocations with minimal disruption. Desks, IT, servers and archives moved evenings and weekends. Fixed-price, fully insured.",
 };
 
 const data = {
+  path: "/office-removals",
   label: "Office Removals",
   pill: "Office & Commercial Relocations",
   title: "Office Removal",

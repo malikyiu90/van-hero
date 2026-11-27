@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/handyman" },
   title: "Local Handyman Services UK — Van Hero",
   description: "Skilled local tradesmen from £45/hour. Flat-pack assembly, TV mounting, shelves, blinds, taps and small repairs. Same-day available, fully insured.",
 };
 
 const data = {
+  path: "/handyman",
   label: "Handyman",
   pill: "Available Today",
   title: "Handyman Services",

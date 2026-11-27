@@ -4,6 +4,8 @@ import Nav from "@/components/Nav";
 import Newsletter from "@/components/Newsletter";
 import Footer from "@/components/Footer";
 import { blogPosts, getPost } from "@/lib/blog";
+import JsonLd from "@/components/JsonLd";
+import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }));
@@ -12,7 +14,25 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const post = getPost(params.slug);
   if (!post) return { title: "Article — Van Hero" };
-  return { title: `${post.title} — Van Hero`, description: post.excerpt };
+  const path = `/blog/${post.slug}`;
+  return {
+    title: `${post.title} — Van Hero`,
+    description: post.excerpt,
+    alternates: { canonical: path },
+    openGraph: {
+      type: "article",
+      url: path,
+      title: post.title,
+      description: post.excerpt,
+      images: [{ url: post.img, alt: post.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images: [post.img],
+    },
+  };
 }
 
 export default function BlogArticle({ params }) {
@@ -23,6 +43,14 @@ export default function BlogArticle({ params }) {
 
   return (
     <main>
+      <JsonLd data={articleSchema({ title: post.title, excerpt: post.excerpt, image: post.img, path: `/blog/${post.slug}` })} />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Blogs", path: "/blogs" },
+          { name: post.title },
+        ])}
+      />
       <Nav />
       <div className="bg-white border-b border-line">
         <div className="mx-auto max-w-wrap px-5 py-3 text-[.82rem] text-muted">

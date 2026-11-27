@@ -1,11 +1,13 @@
 import ServicePage from "@/components/ServicePage";
 
 export const metadata = {
+  alternates: { canonical: "/storage" },
   title: "Secure Storage with Free Collection — Van Hero",
   description: "Secure, clean and dry storage units from £14/week with free collection and 24/7 access. Individually alarmed, CCTV monitored, contents insured up to £50,000.",
 };
 
 const data = {
+  path: "/storage",
   label: "Storage",
   pill: "From 25–150 sq ft • Free Collection",
   title: "Secure Storage with Free Collection",

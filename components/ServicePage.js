@@ -7,6 +7,8 @@ import ManVanForm from "@/components/ManVanForm";
 import { HowItWorks } from "@/components/Sections";
 import QuoteSection from "@/components/QuoteSection";
 import { posts, areas } from "@/lib/data";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 
 const DEFAULT_TRUST = ["Same Day Available", "Rated 4.9/5 by Customers", "On Time, Every Time", "Experienced Local Crew"];
 
@@ -16,11 +18,23 @@ export default function ServicePage({ data }) {
     sectionHeading, sectionImage, sectionParas = [], features = [],
     pricingIntro, pricingCols = ["Move Size", "Start From", "Van Type", "Crew"], pricing,
     faqHeading, faqIntro = "Everything you need to know. Still got a question? Just call or message us.", faqs = [],
-    form = {}, trust = DEFAULT_TRUST, tipsHeading = "Moving & Packing Tips", quoteWizard = false,
+    form = {}, trust = DEFAULT_TRUST, tipsHeading = "Moving & Packing Tips", quoteWizard = false, path,
   } = data;
 
   return (
     <main>
+      {/* The FAQ markup is built from the same `faqs` array the page renders
+          below, so what Google is told and what the visitor reads can never
+          drift apart. */}
+      <JsonLd data={serviceSchema({ name: label, description: intro, path })} />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: breadcrumbParent, path: "/services" },
+          { name: label },
+        ])}
+      />
+      <JsonLd data={faqSchema(faqs)} />
       <Nav />
 
       <div className="bg-white border-b border-line">
