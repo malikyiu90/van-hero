@@ -138,17 +138,23 @@ function computePrice({ size, inventory, miles, pickup, delivery, extras, hours,
   const labour = money(personHours * RATES.perPersonHourly);
 
   subtotal += RATES.baseCallout;
-  breakdown.push({ label: "Base charge", amount: RATES.baseCallout });
+  breakdown.push({
+    label: `Base charge (call-out + driver & 1 mover for the first ${RATES.freeLabourHours}h)`,
+    amount: RATES.baseCallout,
+  });
 
-  if (labour > 0) {
-    subtotal += labour;
-    breakdown.push({
-      label: driveHours && !explicitHours
-        ? `Labour (${personHours} paid crew-hours · ${h}h x ${c} · ${driveHours}h travel${handling ? ` + ${handling}h handling` : ""})`
-        : `Labour (${personHours} paid crew-hours · ${h}h x ${c})`,
-      amount: labour,
-    });
-  }
+  // The labour line is always shown, even at zero. A line that simply vanishes
+  // reads as "labour was forgotten"; a GBP0.00 line says it was covered by the
+  // base charge, which is what actually happened.
+  subtotal += labour;
+  breakdown.push({
+    label: labour > 0
+      ? (driveHours && !explicitHours
+          ? `Labour (${personHours} paid crew-hours · ${h}h x ${c} · ${driveHours}h travel${handling ? ` + ${handling}h handling` : ""})`
+          : `Labour (${personHours} paid crew-hours · ${h}h x ${c})`)
+      : `Labour (${h}h x ${c} crew — first ${RATES.freeLabourHours}h covered by the base charge)`,
+    amount: labour,
+  });
 
   // mileage
   if (miles) {
